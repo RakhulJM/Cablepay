@@ -1,0 +1,6 @@
+{
+    "require": {
+        "twilio/sdk": "^8.8",
+        "endroid/qr-code": "^6.0"
+    }
+}

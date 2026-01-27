@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-gray-100">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CablePay+</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-800">
+  <main class="max-w-screen-md mx-auto p-4 sm:p-6 lg:p-8">
+    <header class="mb-8">
+      <h1 class="text-4xl font-bold tracking-tight text-gray-900">CablePay+</h1>
+    </header>
+    
+    <section class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
+      <div class="bg-blue-100 p-6 rounded-lg shadow">
+        <h2 class="text-lg font-medium text-blue-800">Active Customers</h2>
+        <p id="kpi-active" class="text-3xl font-semibold text-blue-900">0</p>
+      </div>
+      <div class="bg-yellow-100 p-6 rounded-lg shadow">
+        <h2 class="text-lg font-medium text-yellow-800">Unpaid</h2>
+        <p id="kpi-unpaid" class="text-3xl font-semibold text-yellow-900">0</p>
+      </div>
+      <div class="bg-red-100 p-6 rounded-lg shadow">
+        <h2 class="text-lg font-medium text-red-800">Due Soon</h2>
+        <p id="kpi-due-soon" class="text-3xl font-semibold text-red-900">0</p>
+      </div>
+    </section>
+
+    <section class="bg-white p-6 rounded-lg shadow">
+      <h2 class="text-2xl font-bold mb-4">Customers</h2>
+      <div class="flex flex-col sm:flex-row gap-4 mb-4">
+        <input type="search" aria-label="Search customers" placeholder="Search by name or phone..." class="w-full sm:w-1/2 p-2 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500" />
+        <select aria-label="Filter status" class="w-full sm:w-auto p-2 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500">
+          <option value="all">All</option>
+          <option value="active">Active</option>
+          <option value="inactive">Inactive</option>
+          <option value="duesoon">Due Soon</option>
+          <option value="overdue">Overdue</option>
+          <option value="offers">Offers Applied</option>
+        </select>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="min-w-full divide-y divide-gray-200">
+          <thead class="bg-gray-50">
+            <tr>
+              <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Name</th>
+              <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Phone</th>
+              <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Plan</th>
+              <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Due</th>
+              <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Status</th>
+              <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Last Payment</th>
+            </tr>
+          </thead>
+          <tbody class="bg-white divide-y divide-gray-200">
+            <!-- Rows will be injected dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
