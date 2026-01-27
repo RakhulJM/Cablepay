@@ -18,9 +18,9 @@ $stmtC->execute([$cid]);
 $cust = $stmtC->fetch(PDO::FETCH_ASSOC);
 
 if ($cust && !empty($cust['phone'])) {
-    $account_sid = 'AC279a21c55d07ad68636f4e368f7c8d31';   // Twilio SID
-    $auth_token  = 'd4f54e226b4b0827a7e944a524666c16';     // Twilio token
-    $twilio_number = '+15074787266';
+    $account_sid    = $acc_sid; // Your Twilio SID
+    $auth_token     = $authtok;    // Your Twilio Auth Token
+    $twilio_number  = $twilnum;  // Your Twilio phone number
     $msg = "Dear {$cust['name']}, your payment has been received successfully. Thank you for using CablePay+!";
     $client = new Client($account_sid, $auth_token);
     try {

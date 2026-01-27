@@ -3,9 +3,9 @@ require_once __DIR__ . '/vendor/autoload.php';
 use Twilio\Rest\Client;
 
 function sendNotification($to, $message) {
-    $account_sid = 'AC279a21c55d07ad68636f4e368f7c8d31';
-    $auth_token = 'd4f54e226b4b0827a7e944a524666c16';
-    $twilio_number = '+15074787266';
+    $account_sid    = $acc_sid; // Your Twilio SID
+    $auth_token     = $authtok;    // Your Twilio Auth Token
+    $twilio_number  = $twilnum;  // Your Twilio phone number
 
     $client = new Client($account_sid, $auth_token);
 
