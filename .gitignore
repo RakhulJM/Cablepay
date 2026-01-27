@@ -1,3 +1,1 @@
-$acc_sid   = 'AC279a21c55d07ad68636f4e368f7c8d31'; // Your Twilio SID
-$authtok     = 'd4f54e226b4b0827a7e944a524666c16';    // Your Twilio Auth Token
-$twilnum  = '+15074787266';  
+.env
